@@ -4,7 +4,7 @@
 fine-tuned embeddings, and orchestrated LLM reasoning to handle real enterprise workloads:
 knowledge management, compliance auditing, analytics, and research synthesis.
 
-## Architecture
+## Architecture for SentinelIQ
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
